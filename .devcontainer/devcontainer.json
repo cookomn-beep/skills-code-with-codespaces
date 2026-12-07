@@ -1,6 +1,21 @@
 {
+  "name": "Python",
   "image": "mcr.microsoft.com/devcontainers/base:debian",
-  "features": {"ghcr.io/devcontainers/features/python:1": {}},
-  "customizations": {"vscode": {"extensions": ["ms-python.python"], "settings": {"editor.formatOnSave": true}}},
-  "postCreateCommand": "bash .devcontainer/postCreate.sh"
+  "features": {
+    "ghcr.io/devcontainers/features/python:1": {
+      "version": "latest"
+    }
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-python.python"
+      ],
+      "settings": {
+        "editor.formatOnSave": true
+      }
+    }
+  },
+  "postCreateCommand": "bash .devcontainer/postCreate.sh",
+  "remoteUser": "vscode"
 }
