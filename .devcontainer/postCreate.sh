@@ -1,1 +1,2 @@
-#!/bin/bashecho 'Codespace ready!'
+#!/bin/bash
+echo 'Codespace ready!'
